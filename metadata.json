@@ -1,0 +1,6 @@
+{
+  "name": "LJHotel",
+  "description": "A luxury hotel website for LJHotel in Goma, featuring room bookings, amenities, and stunning views of Lake Kivu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

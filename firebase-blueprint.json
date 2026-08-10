@@ -1,0 +1,27 @@
+{
+  "collections": {
+    "bookings": {
+      "description": "Hotel room bookings",
+      "fields": {
+        "fullName": "string",
+        "email": "string",
+        "checkIn": "string",
+        "checkOut": "string",
+        "roomType": "string",
+        "guests": "number",
+        "status": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "inquiries": {
+      "description": "General contact inquiries",
+      "fields": {
+        "name": "string",
+        "email": "string",
+        "subject": "string",
+        "message": "string",
+        "createdAt": "timestamp"
+      }
+    }
+  }
+}
